@@ -66,6 +66,7 @@ lucide-react/dist/esm/Icon.mjs:
 lucide-react/dist/esm/createLucideIcon.mjs:
 lucide-react/dist/esm/icons/apple.mjs:
 lucide-react/dist/esm/icons/arrow-down-to-line.mjs:
+lucide-react/dist/esm/icons/arrow-left.mjs:
 lucide-react/dist/esm/icons/bell.mjs:
 lucide-react/dist/esm/icons/book-open.mjs:
 lucide-react/dist/esm/icons/briefcase-business.mjs:
