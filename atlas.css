@@ -133,3 +133,15 @@ aside p{margin:9px 0 12px}.faces{display:flex;justify-content:space-between;gap:
 @media(max-width:620px){.app header .syncStatus{position:fixed;right:12px;bottom:14px;z-index:19;max-width:none;padding:9px 14px;background:#3e354c;color:#fff;border-radius:16px}}
 #warning{display:none}#warn:not([hidden]){display:block;background:#ffe4ce;color:#4d2630;padding:9px;text-align:center}
 
+.invitePanel{display:grid;gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;min-width:0}
+.invitePanel strong,.inviteButtons,.newAtlas,.received{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.invitePanel textarea{resize:none;font-size:14px;width:100%;overflow-wrap:anywhere}
+.invitePanel .soft{margin:0}.invitePanel small{color:inherit;opacity:.85}
+.inviteButtons button{flex:1;white-space:nowrap}
+.received{font-size:14px;background:#ecf7ef;color:#205138;border-radius:12px;padding:8px 12px}
+.received .quiet{color:inherit;text-decoration:underline}
+.newAtlas{background:#28213d;color:#fff;padding:10px 12px 10px 16px;border-radius:15px;margin:0 0 16px;font-size:14px;box-shadow:0 5px 20px #271e3314;border:1px solid #ffffff33;position:relative;z-index:2}
+.newAtlas strong{margin-right:auto}.newAtlas button{min-height:38px;border-radius:10px;font-size:14px;justify-content:center}
+.newAtlas .takeUpdate{background:#fbe5b7;color:#2c213c;padding:8px 14px;font-weight:600}
+.newAtlas .later{color:white;width:34px}
+@media(max-width:440px){.newAtlas>svg{display:none}.newAtlas{gap:5px;padding:8px;font-size:13px}.newAtlas .takeUpdate{padding:8px}.newAtlas .later{width:28px}}

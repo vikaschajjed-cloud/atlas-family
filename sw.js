@@ -1,4 +1,7 @@
-const root=new URL('./',self.location.href).href,prefix='atlas:'+root+':',nameAtlas=prefix+'768c13be87e076',assets=["Atlas.gs.txt","atlas.css","atlas.js","atlas.js.LEGAL.txt","favicon.svg","hills.svg","icon192.png","icon512.png","index.html","manifest.webmanifest"].map(file=>root+file)
+const root=new URL('./',self.location.href).href,prefix='atlas:'+root+':',nameAtlas=prefix+'1cb30255e5f4ff',assets=["Atlas.gs.txt","atlas.css","atlas.js","atlas.js.LEGAL.txt","favicon.svg","hills.svg","icon192.png","icon512.png","index.html","manifest.webmanifest"].map(file=>root+file)
+self.addEventListener('message',e=>{
+ if(e.data?.type==='ATLAS_INSTALL_UPDATE')e.waitUntil(self.skipWaiting())
+})
 self.addEventListener('install',e=>e.waitUntil(caches.open(nameAtlas).then(c=>c.addAll(assets.map(url=>new Request(url,{cache:'reload'}))))))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==nameAtlas)await caches.delete(k);await self.clients.claim()})()))
 self.addEventListener('fetch',e=>{
