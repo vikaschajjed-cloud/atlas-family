@@ -1,0 +1,37 @@
+/** @OnlyCurrentDoc */
+// Paste into Extensions > Apps Script in the Google Sheet containing your daily CSV.
+// Select the imported tab and run buildMonthly. Each run creates a new report tab.
+function onOpen() {
+  SpreadsheetApp.getUi().createMenu('Atlas').addItem('Build monthly summary', 'buildMonthly').addToUi();
+}
+function buildMonthly() {
+  const book = SpreadsheetApp.getActiveSpreadsheet();
+  const input = book.getActiveSheet().getDataRange().getValues();
+  const expected = 'Date,Water,Sleep,Steps,Mood,Tasks,Finished,Habits,Checked,WorkoutMinutes,Expenses,Income,Calories';
+  if (!input.length || ![expected,expected.replace(',Calories','')].includes(input.shift().join(','))) throw new Error('Select the imported Atlas daily CSV tab.');
+  const groups = {};
+  for (const r of input) {
+    if (!r[0]) continue;
+    const month = r[0] instanceof Date ? Utilities.formatDate(r[0],book.getSpreadsheetTimeZone(),'yyyy-MM') : String(r[0]).slice(0,7);
+    if (!/^\d{4}-\d{2}$/.test(month)) throw new Error('Use ISO dates or Google Sheets dates in column A.');
+    if (!groups[month]) groups[month]=[];
+    groups[month].push(r);
+  }
+  const output = [['Month','Avg glasses','Avg sleep (h)','Avg steps','Tasks done','Habits done','Workout min','Expenses (INR)','Income (INR)','Net (INR)','Avg kcal']];
+  Object.keys(groups).sort().forEach(month=>{
+    const rows=groups[month];
+    const sum=i=>rows.reduce((a,r)=>a+Number(r[i]||0),0);
+    const avg=i=>{ const n=rows.filter(r=>r[i]!=='' && r[i]!=null).length; return n ? sum(i)/n : ''; };
+    const fraction=(a,b)=>sum(b)?sum(a)/sum(b):'';
+    output.push([month,avg(1),avg(2),avg(3),fraction(6,5),fraction(8,7),sum(9),sum(10),sum(11),sum(11)-sum(10),avg(12)]);
+  });
+  if(output.length<2) throw new Error('No daily entries.');
+  const sheet=book.insertSheet('Atlas '+Utilities.formatDate(new Date(),book.getSpreadsheetTimeZone(),'yyyyMMdd HHmmss'));
+  sheet.getRange(1,1,output.length,11).setValues(output);
+  sheet.getRange(1,1,1,11).setBackground('#332845').setFontColor('white').setFontWeight('bold');
+  sheet.getRange(2,2,output.length-1,3).setNumberFormat('#,##0.00');
+  sheet.getRange(2,5,output.length-1,2).setNumberFormat('0.0%');
+  sheet.getRange(2,8,output.length-1,3).setNumberFormat('#,##0.00');
+  sheet.setFrozenRows(1);
+  sheet.autoResizeColumns(1,11);
+}
