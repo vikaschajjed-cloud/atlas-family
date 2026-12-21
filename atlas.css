@@ -145,3 +145,7 @@ aside p{margin:9px 0 12px}.faces{display:flex;justify-content:space-between;gap:
 .newAtlas .takeUpdate{background:#fbe5b7;color:#2c213c;padding:8px 14px;font-weight:600}
 .newAtlas .later{color:white;width:34px}
 @media(max-width:440px){.newAtlas>svg{display:none}.newAtlas{gap:5px;padding:8px;font-size:13px}.newAtlas .takeUpdate{padding:8px}.newAtlas .later{width:28px}}
+
+.accountTitle{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-bottom:4px}
+.atlasRelease{display:inline-block;font:600 12px/1.5 system-ui;letter-spacing:normal;text-transform:none;color:inherit;white-space:nowrap;padding:2px 9px;border:1px solid currentColor;border-radius:30px;opacity:.85}
+.stage .atlasRelease{margin-left:auto}.repairAtlas{display:flex;align-items:center;justify-content:center;text-decoration:none}

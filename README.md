@@ -1,8 +1,14 @@
 # Atlas · Family planner
 
-[Open Atlas](https://vikaschajjed-cloud.github.io/atlas-family/)
+[Open Atlas](https://vikaschajjed-cloud.github.io/atlas-family/) · [Update an installed copy](https://vikaschajjed-cloud.github.io/atlas-family/update.html)
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
+
+## Update an older installation
+
+If the login screen includes a six-character account suffix or Settings has no update button, use the [Atlas updater](https://vikaschajjed-cloud.github.io/atlas-family/update.html). Open it on the same phone in Atlas or the browser you used to install it. Tap **Update Atlas**. When it confirms the new version, open Atlas and use your existing PIN. Finish saving and close any older windows that are still open. Keep your app and browser data intact.
+
+Version 3 shows your profile name on the unlock screen and displays the version in Settings. The family invitations card shows whether you can issue links. If the phone cannot verify the account, check your connection and tap **Retry**.
 
 ## Join the family
 
@@ -10,14 +16,12 @@ Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, not
 2. Choose a username and a 4–8 digit PIN. Set up your goals and habits.
 3. Save your personal recovery code privately. On a new device, choose **Use recovery code** to connect your existing planner.
 
-You can add Atlas to your home screen from the Chrome menu on Android or the Safari Share menu on iPhone. If the installed app opens separately after you joined, use your recovery code there.
+You can add Atlas to your home screen from the Chrome menu on Android or the Safari Share menu on iPhone. If the installed app opens separately after you joined, use your recovery code there. Find it on your existing device under **Settings → Storage & export → Connect another device**.
 
-## What's new in v2
+## Invitations and updates
 
 - **Invite family** — The administrator can open **Settings → Invite family**, then choose **Share link** or **Copy link**. Send a fresh link privately to each person. Anyone who receives an unused link can claim it.
 - **Update now** — When a new version is ready, tap **Update now** to reload Atlas. You can also use **Settings → Check for updates**. Finish syncing changes before updating.
-
-If you are upgrading from the first version, open Atlas online, close all Atlas tabs and installed windows, then reopen the app. Keep your browser data intact.
 
 ## Publish a website update
 
