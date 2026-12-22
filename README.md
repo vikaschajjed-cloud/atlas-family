@@ -4,6 +4,10 @@
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
 
+## Atlas v7
+
+Daily steps in Wellness and Today use your personal step target. Tap a preset to add a walk or use Other for any amount. Choose Set total for a reading from your watch, or drag the mountain trail and confirm. Steps above the target count. Undo reverses the last saved change. Logging steps is manual and independent of habits.
+
 ## Atlas v6
 
 Dashboard opens with a local sky. Tap the sky icon to preview the other times of day. Open any summary to see its details, or pick a consistency square to review that date.

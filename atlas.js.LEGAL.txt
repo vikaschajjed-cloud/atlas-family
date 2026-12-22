@@ -88,6 +88,7 @@ lucide-react/dist/esm/icons/copy.mjs:
 lucide-react/dist/esm/icons/download.mjs:
 lucide-react/dist/esm/icons/droplet.mjs:
 lucide-react/dist/esm/icons/dumbbell.mjs:
+lucide-react/dist/esm/icons/flag.mjs:
 lucide-react/dist/esm/icons/flame.mjs:
 lucide-react/dist/esm/icons/flask-conical.mjs:
 lucide-react/dist/esm/icons/footprints.mjs:
@@ -109,6 +110,7 @@ lucide-react/dist/esm/icons/mic.mjs:
 lucide-react/dist/esm/icons/minimize-2.mjs:
 lucide-react/dist/esm/icons/minus.mjs:
 lucide-react/dist/esm/icons/moon.mjs:
+lucide-react/dist/esm/icons/mountain-snow.mjs:
 lucide-react/dist/esm/icons/notebook-pen.mjs:
 lucide-react/dist/esm/icons/notebook.mjs:
 lucide-react/dist/esm/icons/orbit.mjs:

@@ -554,3 +554,50 @@ body:has(.sanctuary){overflow:hidden}
 @media(max-width:1100px){.squares{grid-template-columns:repeat(6,1fr)}.squares button{aspect-ratio:auto;height:33px}.forest{height:244px}}
 @media(max-width:740px){.gardenRow{grid-template-columns:100%}.forest{height:202px}.squares{grid-template-columns:repeat(10,minmax(0,1fr));gap:5px}.squares button{height:auto;aspect-ratio:1;font-size:11px}.summaries{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.app .overview{padding:14px}.overview strong{font-size:20px}.overview span{font-size:13px;gap:6px}.overview small{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.airLink small{display:none}.app .airLink{padding:0 13px;font-size:14px}}
 @media(max-width:610px){.horizon h1{max-width:70%}.horizon .dateLabel{font-size:11px}.luminary{left:77%;width:54px}.phase1 .luminary,.phase3 .luminary{top:34%}.skyButton{padding:8px;top:8px;right:9px}.squares{grid-template-columns:repeat(6,1fr);gap:7px}.squares button{font-size:13px;max-height:48px;border-radius:10px}.overview span svg:last-child{display:none}.orchard h2{font-size:25px}}
+
+/* Daily steps */
+.app section.stepTrail{padding:17px;container-type:inline-size;align-self:start;min-width:0}
+.dashboard .stepTrail{order:-4}
+.trailTitle,.trailNumbers,.stepCount,.trailTitle h2,.walkActions,.walkForm>div{display:flex;align-items:center;gap:7px}
+.trailTitle,.trailNumbers,.walkActions{justify-content:space-between}
+.trailTitle h2{font-size:19px}
+.trailTitle h2 svg{color:var(--green)}
+.trailBody{display:grid;grid-template-columns:35% minmax(0,1fr);gap:5%;margin:14px 0 11px}
+.trailScene{border-radius:17px;isolation:isolate;position:relative;background:linear-gradient(170deg,#242d64 0%,#916295 20%,#ffac8b 35%,#ffdba8 53%);min-height:241px;touch-action:none;cursor:ns-resize;user-select:none;-webkit-user-select:none}
+.trailScene:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.trailArt{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;z-index:-1}
+.stepGauge{position:absolute;inset:22px auto 22px 50%;width:16px;transform:translateX(-50%);border-radius:18px;background:#1213319c;box-shadow:0 0 0 2px #ffffff62,inset 0 2px 7px #1a123969}
+.stepGauge i{position:absolute;bottom:0;left:0;right:0;border-radius:18px;background:linear-gradient(#ffdf90,#ff9460 35%,#ff6780);box-shadow:0 0 17px #ffbf7366;transition:height .46s cubic-bezier(.2,.9,.3,1)}
+.stepGauge b{position:absolute;width:8px;left:4px;height:2px;background:white;border-radius:5px;opacity:.8}
+.goalFlag{position:absolute;top:-7px;left:23px;color:#fff;fill:#ffc77b;filter:drop-shadow(0 1px 3px #3c174a)}
+.stepMarker{display:grid;place-items:center;border-radius:50%;position:absolute;left:50%;transform:translate(-50%,50%);height:36px;width:36px;color:#422749;background:#ffdb99;box-shadow:0 4px 10px #1b0a405c,0 0 0 4px #ffffff40;border:2px solid #fff9e3;transition:bottom .48s cubic-bezier(.25,1,.45,1)}
+.trailScene:active .stepMarker,.trailScene:active i{transition:none}
+.summit .stepGauge i{background:linear-gradient(#ffeda6,#59e9c1 40%,#2494ac)}
+.summit .stepMarker{background:#c2ffe3;color:#12634e}
+.stepSpill{position:absolute;inset:0;pointer-events:none}
+.stepSpill span{position:absolute;top:-4px;left:50%;width:22px;border-radius:0 15px 40% 0;transform-origin:left center;border-right:4px solid #8efad8;border-top:6px solid #ffeb98;filter:drop-shadow(0 2px 5px #fff9a5);transition:height .6s}
+.stepSpill span:after{content:'';position:absolute;right:-4px;bottom:0;border-radius:60%;width:5px;height:9px;background:#beffee;animation:trailDrop 1.5s infinite ease-in}
+.stepSpill span+span:after{animation-delay:-.6s}
+@keyframes trailDrop{to{opacity:0;translate:0 14px}}
+.stepControls{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.trailNumbers{color:var(--muted);font-size:13px;font-weight:600}
+.trailNumbers b{border-radius:16px;padding:4px 9px;background:var(--light);color:var(--green)}
+.stepCount{align-items:baseline;flex-wrap:wrap;gap:1px 6px;margin-top:4px}
+.stepCount strong{font-size:clamp(29px,9.5cqi,42px);letter-spacing:-.05em;line-height:1.16;animation:stepReveal .33s ease-out}
+@keyframes stepReveal{from{opacity:.45;transform:translateY(3px)}}
+.trailLeft{color:var(--green);font-size:14px;font-weight:600;margin:3px 0 12px}
+.walkChips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.walkChips button,.walkForm button{min-height:43px;border-radius:13px;font-weight:600;background:var(--light);color:var(--green);font-variant-numeric:tabular-nums}
+.walkChips button:hover{box-shadow:inset 0 0 0 1px var(--green)}
+.walkChips button:active{transform:scale(.94)}
+.walkActions{margin-top:5px}
+.walkActions button{font-size:14px;min-height:39px;font-weight:600;gap:3px}
+.walkActions button:last-child{color:var(--green)}
+.walkForm{display:grid;gap:10px;font-size:14px;min-height:135px;align-content:center}
+.walkForm input{margin-top:5px;min-height:43px}
+.walkForm button:first-child{width:40px}
+.walkForm button:last-child{flex:1;background:var(--green);color:var(--paper);font-size:14px}
+.walkForm button:disabled{opacity:.55}
+.stepHelp{display:block;text-align:center;font-size:12px}
+@container(max-width:310px){.trailBody{grid-template-columns:32% minmax(0,1fr);gap:4%}.walkChips button,.walkActions button,.walkForm button:last-child{font-size:13px}.stepCount small{font-size:12px}.trailTitle h2{font-size:17px}.trailTitle small,.trailNumbers{font-size:12px}.goalFlag{left:21px}.trailNumbers b{padding:3px 6px}}
+@media(max-width:375px){.app section.stepTrail{padding:12px}}
