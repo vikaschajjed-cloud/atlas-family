@@ -35,7 +35,7 @@ function version(worker){
   channel.port1.onmessage=e=>{
    clearTimeout(timer)
    channel.port1.close()
-   if(e.data?.version>=4)resolve(e.data.version)
+   if(e.data?.version>=5)resolve(e.data.version)
    else reject(Error('Old release'))
   }
   worker.postMessage({type:'ATLAS_VERSION'},[channel.port2])

@@ -1,10 +1,10 @@
-const buildId="5829f5598edd4c",files=["Atlas.gs.txt","atlas.css","atlas.js","atlas.js.LEGAL.txt","favicon.svg","hills.svg","icon192.png","icon512.png","index.html","manifest.webmanifest"]
+const buildId="f4d88d96cf709e",files=["Atlas.gs.txt","DM-Sans-OFL.txt","atlas.css","atlas.js","atlas.js.LEGAL.txt","dm-400Regular.woff","dm-700Bold.woff","favicon.svg","hills.svg","horizon.webp","icon192.png","icon512.png","index.html","manifest.webmanifest"]
 const root=new URL('./',self.location.href).href
 const prefix='atlas:'+root+':',nameAtlas=prefix+buildId
 const assets=files.map(file=>root+file)
 self.addEventListener('message',event=>{
  if(event.data?.type==='ATLAS_INSTALL_UPDATE')event.waitUntil(self.skipWaiting())
- if(event.data?.type==='ATLAS_VERSION')event.ports[0]?.postMessage({build:buildId,version:4})
+ if(event.data?.type==='ATLAS_VERSION')event.ports[0]?.postMessage({build:buildId,version:5})
 })
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const existing=await caches.keys()

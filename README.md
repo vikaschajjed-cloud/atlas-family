@@ -4,11 +4,22 @@
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
 
+## Atlas v5
+
+- **Today** opens with a moving mountain scene and quick entry. Tap the rings for your daily insights. The phone dock includes a central + for tasks, meals and other entries.
+- **Year** shows one tile per date. Drag the helix to rotate it, switch to Orbit or Wall, or use the slider, date picker or month labels. The wall runs January through December, Monday first. Switch Months to Activity to find days with entries. Open day takes you to the date you selected.
+- **Goal map** starts with an existing goal. Add up to eight focus areas, each with eight actions. Tap a focus to open it. Press an action to complete it for the selected day. Tap again to reopen it. On a small screen, tap a group in the overview to zoom in. The calendar button beside an action creates a linked task. Task completion, action completion and the numeric goal total are separate. Use Log progress for the total.
+- **Focus timer** opens from the clock icon. Choose a duration, switch between sunset and night, or minimise the session while you work. A finished timer appears in History. Use Phone alerts for reminders outside the app.
+- **Settings → Reduce motion** limits animation. Atlas also follows your device’s reduced motion preference.
+- **Try test mode** uses temporary examples. New personal planners still start empty.
+
+Version 5 uses the same family sync deployment as version 4. Leave your Google Sheet and Apps Script in place. Save pending changes on all devices and update each installed copy. Keep the ZIP files, demo and source code out of the public repository. The additional art and font files must be uploaded with the app. DM Sans is bundled under the SIL Open Font License.
+
 ## Update an older installation
 
 If the login screen includes a six-character account suffix or Settings has no update button, use the [Atlas updater](https://vikaschajjed-cloud.github.io/atlas-family/update.html). Open it on the same phone in Atlas or the browser you used to install it. Tap **Update Atlas**. When it confirms the new version, open Atlas and use your existing PIN. Finish saving and close any older windows that are still open. Keep your app and browser data intact.
 
-Version 4 displays the version number on the unlock screen and in Settings. If the phone cannot verify your role, check your connection and tap **Retry**.
+Version 5 displays the version number on the unlock screen and in Settings. If the phone cannot verify your role, check your connection and tap **Retry**.
 
 ## Manage family
 
