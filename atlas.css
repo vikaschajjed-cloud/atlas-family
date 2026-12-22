@@ -556,8 +556,8 @@ body:has(.sanctuary){overflow:hidden}
 @media(max-width:610px){.horizon h1{max-width:70%}.horizon .dateLabel{font-size:11px}.luminary{left:77%;width:54px}.phase1 .luminary,.phase3 .luminary{top:34%}.skyButton{padding:8px;top:8px;right:9px}.squares{grid-template-columns:repeat(6,1fr);gap:7px}.squares button{font-size:13px;max-height:48px;border-radius:10px}.overview span svg:last-child{display:none}.orchard h2{font-size:25px}}
 
 /* Daily steps */
-.app section.stepTrail{padding:17px;container-type:inline-size;align-self:start;min-width:0}
-.dashboard .stepTrail{order:-4}
+.app section.stepTrail{padding:17px;container-type:inline-size;align-self:stretch;width:100%;min-width:0}
+@media(max-width:785px){.dashboard .stepTrail{order:-4}}
 .trailTitle,.trailNumbers,.stepCount,.trailTitle h2,.walkActions,.walkForm>div{display:flex;align-items:center;gap:7px}
 .trailTitle,.trailNumbers,.walkActions{justify-content:space-between}
 .trailTitle h2{font-size:19px}
@@ -601,3 +601,36 @@ body:has(.sanctuary){overflow:hidden}
 .stepHelp{display:block;text-align:center;font-size:12px}
 @container(max-width:310px){.trailBody{grid-template-columns:32% minmax(0,1fr);gap:4%}.walkChips button,.walkActions button,.walkForm button:last-child{font-size:13px}.stepCount small{font-size:12px}.trailTitle h2{font-size:17px}.trailTitle small,.trailNumbers{font-size:12px}.goalFlag{left:21px}.trailNumbers b{padding:3px 6px}}
 @media(max-width:375px){.app section.stepTrail{padding:12px}}
+
+/* Use the full grid track for size-contained cards, including the Today sidebar. */
+.dashboard aside,.dashboard aside>*{min-width:0}
+.dashboard aside>.stepTrail{flex:none}
+.wellnessGrid>.trackers{align-self:stretch;min-width:0}
+.targetProgress{display:none}
+@media(min-width:786px){
+ .wellnessGrid>.trackers{gap:var(--gap)}
+ .wellnessGrid .tracker{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto auto;align-items:center;gap:14px;padding:clamp(12px,1.3vw,21px) clamp(10px,1.1vw,19px)}
+ .wellnessGrid .tracker .adjust button{height:41px}
+ .wellnessGrid .glassrow{margin:0;flex-direction:column;gap:0}
+ .wellnessGrid .glassrow .cup{height:110px;width:min(100%,98px)}
+ .wellnessGrid .glassrow>div{text-align:center;font-size:14px}
+ .wellnessGrid .glassrow strong{font-size:22px}
+ .wellnessGrid .glassrow small{display:inline;margin-left:4px;font-size:12px}
+ .wellnessGrid .dial{max-width:221px;justify-self:center}
+ .wellnessGrid .targetProgress{display:grid;gap:9px;font-size:12px;font-variant-numeric:tabular-nums}
+ .targetProgress>div:first-child{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap}
+ .targetLine{height:6px;background:var(--hair);border-radius:9px;overflow:hidden}
+ .targetLine i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#478dea,#68def1);transition:width .4s}
+ .rest .targetLine i{background:linear-gradient(90deg,#987beb,#d29efa)}
+}
+@container (max-width:158px){
+ .tracker .adjust button{padding-inline:3px;min-width:27px;font-size:12px}
+ .tracker .adjust button:nth-child(2) svg{display:none}
+ .tracker .between button{font-size:14px;gap:4px}
+}
+@container (max-width:120px){
+ .tracker .between{gap:1px}
+ .tracker .between button:first-child svg{display:none}
+ .tracker .adjust{gap:2px}
+ .tracker .adjust button{padding-inline:2px;min-width:23px;font-size:11px}
+}
