@@ -112,6 +112,7 @@ lucide-react/dist/esm/icons/moon.mjs:
 lucide-react/dist/esm/icons/notebook-pen.mjs:
 lucide-react/dist/esm/icons/notebook.mjs:
 lucide-react/dist/esm/icons/orbit.mjs:
+lucide-react/dist/esm/icons/panels-top-left.mjs:
 lucide-react/dist/esm/icons/pause.mjs:
 lucide-react/dist/esm/icons/pen-line.mjs:
 lucide-react/dist/esm/icons/pill.mjs:
@@ -130,6 +131,7 @@ lucide-react/dist/esm/icons/shirt.mjs:
 lucide-react/dist/esm/icons/sliders-horizontal.mjs:
 lucide-react/dist/esm/icons/smartphone.mjs:
 lucide-react/dist/esm/icons/sparkles.mjs:
+lucide-react/dist/esm/icons/sprout.mjs:
 lucide-react/dist/esm/icons/square.mjs:
 lucide-react/dist/esm/icons/star.mjs:
 lucide-react/dist/esm/icons/sun.mjs:

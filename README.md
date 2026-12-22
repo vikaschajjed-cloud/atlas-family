@@ -4,6 +4,14 @@
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
 
+## Atlas v6
+
+Dashboard opens with a local sky. Tap the sky icon to preview the other times of day. Open any summary to see its details, or pick a consistency square to review that date.
+
+Your forest grows from dated records. Earn up to 10 XP daily. A sapling takes 7 days and 50 XP, a fruit tree 30 days and 210 XP, and a forest 365 days and 2,560 XP. Missing days never resets progress. Use the arrows to preview stages.
+
+Breathe in Wellness offers optional offline sound. Keep the app open for the session. Completed sessions appear in History under Timers.
+
 ## Atlas v5
 
 - **Today** opens with a moving mountain scene and quick entry. Tap the rings for your daily insights. The phone dock includes a central + for tasks, meals and other entries.
@@ -13,7 +21,7 @@ Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, not
 - **Settings → Reduce motion** limits animation. Atlas also follows your device’s reduced motion preference.
 - **Try test mode** uses temporary examples. New personal planners still start empty.
 
-Version 5 uses the same family sync deployment as version 4. Leave your Google Sheet and Apps Script in place. Save pending changes on all devices and update each installed copy. Keep the ZIP files, demo and source code out of the public repository. The additional art and font files must be uploaded with the app. DM Sans is bundled under the SIL Open Font License.
+Version 6 uses the same family sync deployment as version 4. Leave your Google Sheet and Apps Script in place. Save pending changes on all devices and update each installed copy. Keep the ZIP files, demo and source code out of the public repository. The additional art and font files must be uploaded with the app. DM Sans is bundled under the SIL Open Font License.
 
 ## Update an older installation
 
