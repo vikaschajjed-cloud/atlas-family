@@ -1090,3 +1090,52 @@ body:has(.hzoom){overflow:hidden}.zoom12{width:min(100%,440px);max-height:92dvh;
 @media(max-width:365px){.v12 .habitActions{gap:6px}.v12 .habitActions button{gap:3px}.v12 .habitTop>.between h2{font-size:17px}.v12 .habitTop .row{font-size:13px}.n12 .mobileFoot .dest{font-size:13px}}
 @media(max-height:550px){.n12 .sidePins{min-height:90px}.n12 .panel12 .options12{flex-shrink:0;overflow:visible}}
 .app.v12.Dusk:not(.Carbon){--side:var(--paper)}.app.v12.Dusk .side12 .dest[aria-current]{color:var(--paper)}.app.v12.Dusk .n12 .save12[aria-pressed=true]{color:var(--green)}
+
+/* Atlas v13 */
+.app.v12 section.summit13{display:grid;gap:12px;min-width:0;grid-template-columns:minmax(0,1fr);text-align:center}
+.summit13 .between{gap:6px}.summit13 .between b{flex:none;color:var(--green);font-size:14px}
+.summit13 button{min-height:40px;padding-inline:9px}
+.summit13 .peakName{color:var(--ink);font-size:18px;letter-spacing:-.035em;min-width:0;text-align:left;padding:0;gap:7px}
+.summit13 .peakName strong{overflow-wrap:anywhere}.peakName svg{color:var(--green);flex:none}
+.summit13 p,.summit13 .vMedals{margin:0}.summit13 .vMedals button{padding-inline:13px}
+.summit13 .vMedals summary{color:var(--green)}.summit13 .vMedals span{color:var(--ink);background:var(--light)}
+.summit13 .vMedals p{margin:10px 0}.summit13 form input{flex:1;width:100%;min-width:0}
+.summit13 .ridge13{display:block;width:100%;height:auto;border-radius:12px;transition:filter .9s}
+.season1 .ridge13{filter:sepia(.56) saturate(1.43)}.season2 .ridge13{filter:hue-rotate(31deg) saturate(.62) brightness(1.1)}
+.climb13{transition:stroke-dashoffset .85s ease}.marker13{transition:transform .85s ease}
+.beacon13{animation:signal13 2.8s ease-in-out infinite}.mist13{animation:drift13 21s ease-in-out alternate infinite}
+@keyframes signal13{50%{opacity:.14;transform:scale(1.35)}}
+@keyframes drift13{to{transform:translateX(27px)}}
+.v12 .calPane .calBlock.habitBlock{background:#f8edc6;border-color:#bb872c;color:#4d3912}
+.v12 .calColumn>i{background:#c56236}.v12 .calGhost{background:#0d5144;color:white}
+.v12 .dayPlan{background:var(--light);border-radius:12px}.dayPlan p{margin:0}
+.app.v12 .sanctuary{background:#092c26;--logo-bg:#0b3d31;--accent:#f4ad65;color:#fcfff5}
+.app.v12 .sanctuary .vista{background:#0e392e}.app.v12 .sanctuary .vista:before{background:url(./pine.png) 65% center/cover}
+.app.v12 .sanctuary .vista:after{background:linear-gradient(165deg,#0d302cd9,#163e3696 55%,#082922f2)}
+.app.v12 .sanctuary.moonlight .vista{filter:saturate(.5) brightness(.48)}
+.sanctuary:not(.moonlight) .pulseStar,.sanctuary:not(.moonlight) .meteor,.sanctuary.moonlight .flock{display:none}
+.app.v12 .sanctuary>.between,.app.v12 .focusBody h2,.app.v12 .air h2,.v12 .breathOrb,.v12 .vPetals strong{font-family:DM,Arial,sans-serif;font-weight:700;letter-spacing:-.04em;color:#fbfcf3}
+.v12 .sanctuary .timeArt{background:radial-gradient(circle,#123e35bf 25%,#133d3555 63%,transparent 70%)}
+.v12 .sanctuary .digits{color:#fffcf3}.v12 .sanctuary .digits small{display:block;color:#ffe0ac}
+.v12 .sanctuary .petals i{border-color:#dceacf47}.v12 .sanctuary .petals i:after{box-shadow:0 0 9px #e2f0ca}
+.app.v12 .sanctuary button,.app.v12 .sanctuary input{background:#0d312ca6;color:#fff;border-radius:12px;border:1px solid #ffffff52}
+.app.v12 .sanctuary .begin,.app.v12 .presets button[aria-pressed=true],.app.v12 .air .primary{background:#f8e8c6;color:#0c382d}
+.app.v12 .sanctuary .waymark{color:#fff}.app.v12 .focusBody small{color:#f0f3e8;text-shadow:0 1px 4px #0a332d}
+.v12 .air,.v12 .vPetals>div{background:radial-gradient(ellipse at 48% 40%,#286657,#0a3029 76%);border-radius:20px}
+.v12 .air::backdrop{background:#051c1bb3}.app.v12 .airLink{background:#124e44;border-radius:12px}
+.app.v12 .air .soft{background:#ffffff24;color:#fff}.v12 .vPetals strong{font-style:normal;margin-bottom:6px}
+.v12 .airMinutes button[aria-pressed=true]{background:#315f52;outline-color:#ffdc9c}
+.v12 .sanctuary .presets{max-width:100%;flex-wrap:wrap;justify-content:center}
+.v12.still :is(.ridge13,.ridge13 *,.sanctuary *){animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){.ridge13,.ridge13 *,.app.v12 .sanctuary *{animation:none!important;transition:none!important}}
+.app.v12 .jStory{background:radial-gradient(ellipse at 88% 128%,#db9e62 0,transparent 41%),linear-gradient(125deg,#0a2e2a,var(--story))}
+.app.v12 .jAtlas{background:radial-gradient(ellipse at 28% 50%,#215854 0%,#112f30 53%,#092622)}
+.v12 :is(.jStory,.jAtlas) small,.app.v12 .jAtlas .vCard>p{color:#d9e8dc}
+.v12 .jStory article strong,.v12 .jAtlas .vCard>h2{font-family:DM,Arial,sans-serif;font-weight:700}
+.v12 .jAtlas .vForm,.v12 .jStory .between button,.v12 .jOrbit .soft,.v12 .jPlaces button{background:#0a242299;color:white}
+.v12 .jAtlas .vForm :is(input,textarea,select){background:#244640;color:#f3faf2}
+.v12 .jAtlas .primary{color:#0e382d;background:#f5dfb5}
+.v12 .vDialog,.v12 .vDialog::backdrop,.v12 .jPoster::backdrop{background:#0a2725}
+.v12:not(.Dusk) .squares i{background:#94c6af}.v12 .squares button{border-radius:6px}
+.v12 .vMeter progress::-webkit-progress-value{background:var(--green)}
+.v12 .sanctuary~.toast{display:none}

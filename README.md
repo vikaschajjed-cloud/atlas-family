@@ -4,6 +4,16 @@
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
 
+## Atlas v13
+
+**Calendar** → Plan my day or Plan my week. Atlas reserves time for unfinished habits first, then fits flexible tasks and optional goal sessions around them. The default habit block is 30 minutes. An existing task with the same name can share the time. Review the plan before applying it.
+
+Drag a habit within its day, resize the lower edge or tap it to enter a precise time. Review and apply the change. Atlas remembers the time and length for future plans. If a commitment blocks that time, the planner suggests a nearby slot and keeps your preference. Use the day list below the calendar to log a habit. Metric-linked habits still use the original log.
+
+**Dashboard** → Mount Atlas. Tap the pencil to name your mountain. The trail uses your existing history, XP, medals and eight milestones. Preview stages with the arrows or replay your climb. Focus and Breathe now use the pine palette.
+
+Update each device from Settings → Check for updates. This release uses the existing Google Sheets deployment.
+
 ## Atlas v12
 
 Open a category under Browse or use More → Find a page. Select the pin to show a page in the sidebar and the bookmark to show it on the bottom bar. A page can appear in both. The bottom bar has four slots. When it is full, choose a shortcut to replace. Use the menu at the top left on phones to open the sidebar. Both lists are saved with your planner.
@@ -40,7 +50,7 @@ Update each device from Settings → Check for updates, or use the update link. 
 - **Dream Board** — add a vision, date, reason, cost and next step. Optionally link an existing goal, habit and savings jar. Add the next step to Today. If you choose a cover, Atlas stores a resized JPEG in your encrypted planner, with a combined cover limit of about 420 KB.
 - **Plans** — select Week, Month, Quarter or Year, add priorities and save a theme and reflection. Move open priorities forward or turn them into tasks. Once scheduled, complete or move those tasks in Tasks or Calendar.
 - **Calendar** — choose Plan my day or Plan my week. Review the proposed schedule before applying changes. Set wake time, peak focus hours, breaks and whether to keep timed family commitments fixed. Drag the bottom handle to resize a time block or tap it and enter a duration. Export .ics saves the visible dates as a file with local times. Keep that file private. It does not establish two-way calendar sync.
-- **My forest** — earn medals, review active days and unlock replay and seasonal colours at the sapling stage. Copy challenge puts a short progress message on the clipboard for you to share. Other planners stay private.
+- **Achievements** — earn medals, review active days and unlock replay and seasonal colours at the foothills. Copy challenge puts a short progress message on the clipboard for you to share. Other planners stay private.
 - **Manifestations** — select a year, add words or phrases and personalise your scrolling word, speed, type and colour. Show manifestations opens the full-screen wall. Pause stops motion. Reduced motion preferences are respected.
 - **Savings** — create separate jars, record deposits and withdrawals, and see the remaining weekly amount and transaction history. After seven days a positive balance can give a projected date using average net savings since the first entry. These are manual records. No money moves, and no expense or bank account is changed.
 
@@ -68,7 +78,7 @@ Daily steps in Wellness and Today use your personal step target. Tap a preset to
 
 Dashboard opens with a local sky. Tap the sky icon to preview the other times of day. Open any summary to see its details, or pick a consistency square to review that date.
 
-Your forest grows from dated records. Earn up to 10 XP daily. A sapling takes 7 days and 50 XP, a fruit tree 30 days and 210 XP, and a forest 365 days and 2,560 XP. Missing days never resets progress. Use the arrows to preview stages.
+Your climb progresses with dated records. Earn up to 10 XP daily. The foothills take 7 days and 50 XP, high camp takes 30 days and 210 XP, and the summit takes 365 days and 2,560 XP. Missing days never resets progress. Use the arrows to preview stages.
 
 Breathe in Wellness offers optional offline sound. Keep the app open for the session. Completed sessions appear in History under Timers.
 

@@ -157,7 +157,6 @@ lucide-react/dist/esm/icons/shirt.mjs:
 lucide-react/dist/esm/icons/sliders-horizontal.mjs:
 lucide-react/dist/esm/icons/smartphone.mjs:
 lucide-react/dist/esm/icons/sparkles.mjs:
-lucide-react/dist/esm/icons/sprout.mjs:
 lucide-react/dist/esm/icons/square.mjs:
 lucide-react/dist/esm/icons/star.mjs:
 lucide-react/dist/esm/icons/sun.mjs:
