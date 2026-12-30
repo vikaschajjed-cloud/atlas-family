@@ -4,6 +4,16 @@
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
 
+## Atlas v9
+
+- **Calendar** opens a rolling seven-day view starting on the selected date. Use Day or Month to change scale. Drag a flexible event or tap it to set an exact date and time. Review and apply to confirm. For a series, only the selected occurrence moves. Fixed and finished events stay in place.
+- **Calendar instructions** accept commands such as “Move my 2 p.m. call to 5 p.m.” or “Move team check-in to 3 Feb at 14:30”. Pick the starting date first. Use a year to specify an earlier date. Ambiguous names need a start time or a more precise title.
+- **Plan my day** considers the selected date, unfinished tasks, overdue one-offs, fixed commitments, goal priority and the sleep target in Settings. Set a wake time and preview the plan. Next-day changes and items that cannot fit are listed before you approve. Check for meetings that should be marked Fixed.
+- **Goals** automatically recognise the unit “steps”. A daily target or a target matching your daily Wellness setting uses today's steps. Other step goals add recorded days through the deadline. Edit a goal to set the source, start date and earlier progress. Use a start date of January 1 for a calendar-year goal. Habits can follow daily step, water or sleep thresholds. A morning walk stays a separate check-off.
+- **History** shows current daily totals, including one calorie total per meal. Open Food diary for individual foods. Measurements, meals and activity edits are consolidated by day. Keep an older export if you need the prior edit trail.
+- **Goal map** offers eight editable focuses. Review or deselect ideas before adding. Existing focuses stay in place. Habits can create a linked goal. Suggestions combine topic-specific guides with a background Crossref paper search. The automatic query uses broad topic keywords. Custom searches send only your entered search terms. Study matches are reading leads. Atlas does not evaluate whole studies or make medical recommendations. Saved guidance works offline.
+- **Sync** uses the existing private Google Sheets deployment. Update all devices on the same planner. Check Settings for Synced before switching devices. Active planners recheck about every 30 seconds and when returning to the app. Encrypted cached data and pending edits stay on the device for offline use. Different records and independent Add steps actions can merge. Use Set total to correct a cumulative count. Two different totals may need a choice. If you see Sync conflict, export first and use Compare step totals. Legacy step recovery takes other fields from the cloud, so review other offline changes before proceeding. Never uninstall or clear storage to fix a conflict.
+
 ## Atlas v8
 
 Daily steps now fills the right column on Today. On wider screens, Wellness aligns steps, water and sleep in a single row and shows progress toward your targets. The phone layout keeps the compact controls.

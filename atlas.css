@@ -634,3 +634,34 @@ body:has(.sanctuary){overflow:hidden}
  .tracker .adjust{gap:2px}
  .tracker .adjust button{padding-inline:2px;min-width:23px;font-size:11px}
 }
+
+/* Atlas calendar */
+.schedule{display:grid;gap:13px;grid-template-columns:minmax(0,1fr);min-width:0;margin-bottom:22px}
+.schedule input[type=date],.schedule input[type=time]{width:auto}
+.schedule form input{min-width:0;flex:1}
+.dayPlan,.atlasGuide{padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--hair);display:grid;gap:12px;min-width:0}
+.calPane{isolation:isolate;max-height:63dvh;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:15px;position:relative;--paper:#fffcf7}
+.Dusk .calPane{--paper:#252339}
+.calGrid,.monthGrid{display:grid;font-size:12px;background:var(--paper)}
+.calGrid>*{border-right:1px solid var(--line);min-width:0;background:var(--paper)}
+.calGrid .calTop,.calGrid .calAxis{position:sticky;z-index:3;background:var(--paper);color:var(--muted);font-weight:600;font-size:12px;text-align:center}
+.calGrid .calTop{top:0;padding:13px 0;border-bottom:1px solid var(--line);border-radius:0}
+.calGrid .calAxis{left:0;z-index:2;padding-top:5px}
+.calGrid .calTop.calAxis{z-index:4;padding-top:13px}
+.calGrid .calColumn{position:relative}
+.calColumn>button[data-hour],.calAxis>div{display:block;height:76px;min-height:0;width:100%;border-radius:0;border-top:1px solid var(--line);background:linear-gradient(transparent 49%,var(--hair) 50%,transparent 51%)}
+.calColumn>i{position:absolute;height:2px;width:100%;background:#ed6982;pointer-events:none}
+.calPane .pick,.calColumn button[data-hour]:hover{background-color:color-mix(in srgb,var(--ring1) 17%,var(--paper));color:var(--ink)}
+.calPane .calBlock{background:#c2e6ff;color:#172844;border-left:3px solid #419eef;display:block;overflow:hidden;min-height:0;padding:3px 5px;font-size:12px;line-height:1.22;font-weight:600;text-align:left;width:100%;border-radius:6px;touch-action:none;cursor:grab;user-select:none;-webkit-touch-callout:none;overflow-wrap:anywhere}
+.calPane .calBlock.linked{background:#a4ebce;border-color:#1dad84}
+.calPane .calBlock.urgent{background:#ffd4ab;border-color:#ed8952}
+.calPane .calBlock.locked{background:#dcd0f9;border-color:#9476e3;cursor:pointer;touch-action:auto}
+.calGhost{position:fixed;background:#f9cfac;color:#27223a;padding:10px;box-shadow:0 8px 28px #15112655;border-radius:12px;font-size:13px;z-index:200;pointer-events:none}
+.anytime,.monthGrid>div{padding:5px;min-height:36px}
+.monthGrid{grid-template-columns:repeat(7,minmax(103px,1fr))}
+.monthGrid>div{min-height:90px;border:1px solid var(--line);background-color:var(--paper)}
+.monthGrid>div>button:first-child{padding:5px 1px;font-size:12px}
+.monthGrid .calBlock,.anytime .calBlock{margin-top:3px}
+.atlasGuide a{color:var(--green);text-decoration:underline;overflow-wrap:anywhere}
+.atlasGuide .row input:not([type=checkbox]){min-width:0;flex:1}
+.atlasGuide small{line-height:1.45}
