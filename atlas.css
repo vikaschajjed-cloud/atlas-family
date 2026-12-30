@@ -685,8 +685,6 @@ body:has(.sanctuary){overflow:hidden}
 .vBalance>div{flex:1;min-width:0}
 .vBalance h2{font-size:clamp(22px,3vw,34px);margin-block:6px}
 .vJar{width:40%;max-width:200px;filter:drop-shadow(0 10px 8px #14112728)}
-.vCoin{animation:vDrop .65s cubic-bezier(.4,0,.2,1.4) backwards}
-@keyframes vDrop{from{transform:translateY(-180px) rotate(60deg)}}
 .vCover{width:100%;aspect-ratio:2.1;object-fit:cover;border-radius:16px;display:block}
 .vLand{background:radial-gradient(circle at 68% 50%,#fff4bf 0 10%,#ffb78a66 10.4%,transparent 22%),linear-gradient(175deg,#474876,#ce889a 49%,#ffcea0 65%,#775479);position:relative;overflow:hidden}
 .vLand:after,.vLand:before{content:'';position:absolute;inset:0;background:linear-gradient(155deg,#ffb785,#604e82 55%,#4e3c6b);clip-path:polygon(0 47%,22% 64%,39% 43%,66% 72%,87% 49%,100% 55%,100% 100%,0 100%)}
@@ -748,3 +746,108 @@ body:has(.vDialog[open]){overflow:hidden}
 @media(max-width:650px){.vWall .between{flex-wrap:wrap}.vWall .between small{font-size:10px}.vCard .vHabit{padding:6px}.vForm{padding:12px}.vCard .vBalance{gap:8px}.vWall .row{gap:5px}.vWall button{padding:7px 10px}.app header .row{min-width:0}.app header .viewIcon{flex-shrink:0}}
 @media(max-width:470px){.app header>.row:first-child{font-size:16px;overflow-wrap:anywhere}.app header .viewIcon{display:none}}
 @media(prefers-reduced-motion:reduce){.vWall *,.vCoin,.vPetals,.vPetals i,.vFlower *{animation:none!important;transition:none!important}.vPetals i{display:none}}
+
+.vJar{overflow:visible;width:46%;max-width:240px}
+.coinFlight{animation:coinFlight .87s both;animation-timing-function:cubic-bezier(.45,.02,.91,.65)}
+@keyframes coinFlight{
+ 0%{transform:translate(var(--fallX),var(--fallY)) rotate(-230deg) scale(.5);opacity:0}
+ 15%{opacity:1}
+ 62%{transform:translateY(2px) rotate(13deg) scale(1.03,.94)}
+ 74%{transform:translateY(-11px) rotate(-10deg)}
+ 85%{transform:translateY(1px) rotate(5deg)}
+ 93%{transform:translateY(-3px) rotate(-2deg)}
+ 100%{transform:translate(0) rotate(0)}
+}
+.app{--jSky:#238d88}
+.app.Dusk{--jSky:#78ded3}
+.app.Dusk.Lagoon,.jLagoon{--paper:#11313a;--green:#92f1dc;--light:#45deb71c;--ink:#f1fffb;--muted:#abc8d1;--jSky:#87dbff;--navcolor:#091f28;--tint:#237e77;--deep:#061920;--peach:#60cecc}
+.app.Dusk.Orchid,.jOrchid{--paper:#2c1c42;--green:#f6b7f0;--light:#e6afff19;--ink:#fff5ff;--muted:#d0b8e6;--jSky:#afcaff;--navcolor:#1b112d;--tint:#794b92;--deep:#130e21;--peach:#bba5ff}
+.app.Dusk.Ember,.jEmber{--paper:#322127;--green:#ffbd95;--light:#ff8f651a;--ink:#fff5eb;--muted:#dfbbaf;--jSky:#f59979;--navcolor:#23161a;--tint:#814035;--deep:#1a1015;--peach:#ff946e}
+.app.Dusk:is(.Lagoon,.Ember,.Orchid){background:radial-gradient(ellipse 90% 550px at 64% -190px,var(--tint),transparent),var(--deep)}
+.Dusk:is(.Lagoon,.Ember,.Orchid) :is(nav,nav.show,.dock,.modal,.toast){background:var(--navcolor)}
+.Dusk:is(.Lagoon,.Ember,.Orchid) :is(.primary,.avatar,.week .selected,.box.on){background:linear-gradient(120deg,var(--green),var(--peach));color:#151b29}
+.Dusk:is(.Lagoon,.Ember,.Orchid) nav .active{box-shadow:inset 3px 0 var(--green);background:var(--light)}
+.app.Parchment{--paper:#fffcf3;--green:#925433;--ink:#482d23;--light:#f4e3cb;--muted:#795f50;--line:#ead9c6;--jSky:#bf6d42;background:linear-gradient(150deg,#f3e2c9,#fff9ed)}
+.Parchment :is(section,nav,nav.show,.modal,.dock){background-color:#fffcf3}
+.jSwatches,.jMetrics,.jSignals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px}
+.jSample{padding:10px 13px;border:1px solid var(--line);border-radius:16px;justify-content:flex-start;font-size:14px}
+.jSample i{height:32px;width:32px;display:block;border-radius:50%;background:linear-gradient(125deg,var(--peach,#ffbc86) 30%,var(--tint,#775888) 30% 65%,var(--deep,#191328) 65%)}
+.jSample.jForest i{background:linear-gradient(120deg,#fafce8,#1a5339)}
+.jSample.jOcean i{background:linear-gradient(120deg,#e1f7ff,#195395)}
+.jSample.jPlum i{background:linear-gradient(120deg,#ffebe8,#92416a)}
+.jSample.jParchment i{background:linear-gradient(120deg,#fffcf3,#ae693a)}
+.jSample[aria-pressed=true],.jMetrics button[aria-pressed=true]{border-color:var(--green);background:var(--light)}
+.jCheck{display:flex;gap:10px;min-height:36px;justify-content:flex-start}
+.jCheck[aria-pressed=true]{color:var(--green)}
+.jCheck svg{flex-shrink:0}
+.jPre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:56vh;overflow:auto}
+.jMovement,.jSpine{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:16px;align-items:center}
+.jMovement h2{font:38px Georgia;margin:6px 0}
+.jBars{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;align-items:end;font-size:12px}
+.jBars i{display:block;margin:6px auto;width:min(60%,32px);border-radius:9px 9px 4px 4px}
+.jStop{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.jStop strong{font-size:26px;font-variant-numeric:tabular-nums}
+.jStop small{flex-basis:100%}
+.vCard :is(input,select){max-width:100%;min-width:0}
+.app .jBook{display:grid;align-content:space-between;aspect-ratio:.72;color:#fff6de;padding:12% 9% 12% 16%;background:linear-gradient(90deg,#090b1b44,#fff2 6%,#12092955 8%,transparent 11%,#07091b22),linear-gradient(140deg,#fff2,transparent);border-radius:5px 14px 14px 5px;box-shadow:0 3px #e0cdaf,0 6px #937d68,0 16px 24px #0a0c272b;max-width:174px;width:100%;gap:7px;transform:rotate(-3deg);transition:transform .45s;margin:5px auto 12px;overflow:hidden}
+.jBook:hover{transform:rotate(0) translateY(-4px)}
+.jBook strong{font:italic clamp(16px,2vw,24px)/1.05 Georgia;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.app .jBook small{color:#fff9;letter-spacing:.2em;font-size:9px}
+.jSpine :is(p,h2){margin:5px 0}
+.jSpine b{color:#dc9242}
+.jSpine .vMeter{margin:7px 0;font-size:13px}
+.app section.vBanner.jShelf{background:radial-gradient(ellipse at 88% 125%,#c7834a38,transparent 62%),var(--paper)}
+.app section.vBanner.jCare{background:radial-gradient(circle at 85% 150%,#74d8cc51,transparent 53%),var(--paper)}
+.app section.vBanner.jJournal{background:radial-gradient(ellipse at 85% 106%,#d681ad42,transparent 65%),var(--paper)}
+.jWriting{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.jWriting label:first-child,.jWriting label:has(textarea[rows="6"]){grid-column:1/-1}
+.jWriting textarea{line-height:1.6}
+.jLetter{padding:clamp(16px,5vw,45px);border-radius:14px;color:#513528;background:linear-gradient(163deg,#fffbec,#f4dbbc);font:20px/1.6 Georgia}
+.app .jLetter small{color:#83574c}
+.jLetter p{margin-block:16px}
+.jMetrics button,.jSignals p{padding:16px;display:grid;justify-items:start;gap:5px;border:1px solid var(--line);border-radius:16px;text-align:left;font-size:14px;overflow-wrap:anywhere}
+.jSignals p{display:block;color:var(--muted)}
+.jSignals b{color:var(--ink)}
+.jMetrics button strong{font:32px Georgia}
+.jChart,.jTrack{display:flex;gap:3px;height:124px;align-items:stretch}
+.jChart button,.jTrack button{flex:1;min-width:0;padding:0;display:flex;align-items:end}
+.jChart i,.jTrack i{display:block;width:100%;border-radius:6px;background:var(--jSky);transition:height .4s}
+.jChart button[aria-pressed=true] i{background:var(--green)}
+.app section.jStory,.app section.jAtlas{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);gap:20px;color:white;background:radial-gradient(ellipse at 80% 128%,#e7a277 0,transparent 42%),linear-gradient(145deg,#12192f,var(--story,#2c3561));border-radius:25px}
+.jStory:before,.jAtlas:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(2px 2px at 26px 21px,#fffa,transparent),radial-gradient(1px 1px at 41px 80px,#fff9,transparent);background-size:147px 93px,91px 101px}
+.app .jStory small,.app .jAtlas small{color:#e1e7f7}
+.jStory article{text-align:center;display:grid;align-content:center;gap:12px;padding:24px 4%;min-height:clamp(300px,48vh,510px);animation:jRise .68s backwards;min-width:0;overflow-wrap:anywhere}
+.jStory article span{font:italic clamp(20px,3.5vw,37px) Georgia}
+.jStory article strong{font:clamp(42px,7.8vw,112px)/1.05 Georgia;letter-spacing:-.045em;color:#ffdeaa;text-shadow:0 0 46px #ffdb9234}
+.jStory article p{font-size:clamp(15px,2vw,21px);color:#fff4dc}
+.jStory .between button,.jOrbit .soft,.jPlaces button{padding:10px 15px;border-radius:32px;min-height:42px;background:#14142c70;color:white}
+.jTrack{height:12px;gap:8px}
+.jTrack i{height:4px;background:#fff}
+.jYear{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:4px}
+.jYear i{display:block;border-radius:4px;aspect-ratio:1;max-height:46px}
+@keyframes jRise{from{transform:translateY(18px) scale(.96);opacity:0}}
+.app section.jAtlas{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;background:radial-gradient(ellipse at 28% 50%,#22456a 0%,#12223e 53%,#131432);padding:clamp(14px,3vw,38px)}
+.jOrbit{min-width:0;align-self:start;position:sticky;top:0}
+.jOrbit canvas{display:block;cursor:grab;width:100%;max-width:510px;aspect-ratio:1;margin:auto;touch-action:none;filter:drop-shadow(0 0 18px #67c8ff4d)}
+.jOrbit canvas:active{cursor:grabbing}
+.jOrbit .row{justify-content:center;gap:10px}
+.app .jAtlas .vCard>h2{font:clamp(28px,4vw,58px)/1.04 Georgia;letter-spacing:-.04em;color:white}
+.app .jAtlas .vCard>p{color:#cad7ec}
+.jAtlas .vForm{background:#10162b96;color:#edf4ff}
+.jAtlas .vForm :is(input,textarea,select){color:white;background:#243550;border-color:#ffffff26;color-scheme:dark}
+.jPlaces{display:flex;gap:8px;flex-wrap:wrap;max-height:250px;overflow:auto}
+.jPlaces button{border:1px solid #ffffff26;font-size:14px}
+.jPlaces button[aria-pressed=true]{background:#ffffff17;border-color:#9febdd}
+.still .jSpin{display:none}
+@media(prefers-reduced-motion:reduce){.jSpin{display:none}.coinFlight,.jStory article{animation:none!important}}
+@media(max-width:780px){.app section.jAtlas{grid-template-columns:minmax(0,1fr)}.jOrbit canvas{max-width:350px}.jYear{gap:2px;grid-template-columns:repeat(21,minmax(0,1fr))}.jMetrics,.jSwatches{grid-template-columns:repeat(2,minmax(0,1fr))}.jSignals{grid-template-columns:minmax(0,1fr)}.jOrbit{position:relative}}
+@media(max-width:560px){.jMovement,.jWriting{grid-template-columns:minmax(0,1fr)}.jStory .between button{padding:8px 11px}.jChart{gap:1px}.jSample{padding:8px;font-size:13px}.jSample i{width:23px;height:23px}.jMetrics button{padding:12px}.jMetrics button strong{font-size:25px}.jMetrics button small,.jBars small{font-size:11px}.jSpine{gap:12px}.jYear i{border-radius:2px}}
+.jPoster{width:min(420px,92vw);border-radius:24px;background:var(--paper);color:var(--ink);padding:18px;border:1px solid var(--line)}
+.jPoster::backdrop{background:#050920ae;backdrop-filter:blur(10px)}
+.jPoster img{display:block;max-width:100%;max-height:55dvh;border-radius:12px;margin:14px auto;user-select:auto;-webkit-touch-callout:default}
+.jPoster a{display:block;text-decoration:none;text-align:center}
+.jPoster p{font-size:13px;margin-top:10px}
+.vMeter b{flex:none;white-space:nowrap}
+.vMeter progress{flex:1}
+.vJar{scroll-margin:40px}
+.jChart button{border-radius:0}

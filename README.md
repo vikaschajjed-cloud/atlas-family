@@ -4,6 +4,23 @@
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
 
+## Atlas v11
+
+Use Settings → Check for updates on each device. Your existing planner, invitations and Google Sheets deployment stay in place. Wait for Synced before switching devices. Try test mode for a temporary planner with examples.
+
+- **Savings** — record a deposit to drop gold rupee coins into a glass jar. A full jar represents 40 coins. Small deposits still animate. The balance and percentage show the actual amounts, including overfunding. Withdrawals reduce the balance. Reduced motion shows the final stack immediately.
+- **Bookshelf** — add books or courses and keep a wishlist. Each session takes new pages or lessons completed, minutes and a highlight. Correct a session from the title’s history. Rate a title, save notes, or add a study task to Today.
+- **Wellness** — Movement studio includes quick workouts, a stopwatch, optional distance, energy check-ins, repeat workouts, a daily target and seven-day totals. Keep the view open until you log the stopwatch. Only recorded workouts sync.
+- **Journal** — write a dated reflection, gratitude, win and focus for tomorrow. Search entries or write a future letter. The planner hides the body until the selected date and shows a Dashboard notice when it is ready. This is an in-app date check. A full backup contains letter text. Keep your backups private.
+- **Insights** — compare the last 7, 30 or 90 days with the previous period. Tap a metric and a bar to see the entry. Missing measurements are omitted from averages. The sleep and steps comparison needs three recorded days in each group.
+- **Replay** — switch between weekly replay and annual Wrapped. Play, pause or step through seven cards. Save this card opens a private image preview. Download the PNG or press and hold the image where supported. Check the card for personal details before sharing it.
+- **Self-care** — track daily rituals or add your own. Switch colours here or in Settings. Lagoon, Orchid, Ember and Parchment join the original four themes.
+- **Travel** — save a wishlist, planned trip or visited destination. Rotate the globe and tap it while editing to choose a pin. The offline list includes approximate points for countries and selected cities. You can enter coordinates directly. Import a previous checklist to copy only new items, all unchecked. The original trip stays unchanged. Add itinerary items to Calendar and record trip expenses in Money. Link a savings jar for funding progress.
+
+Edit Goals or Habits to link reading, lessons, study time, distance, journal days or self-care. Progress recalculates when records change. These new records use the same encrypted planner and offline sync queue. No additional account, paid service, or Apps Script deployment is needed for v10 users.
+
+Globe artwork uses a sampled land mask derived from Natural Earth via the QGIS world map dataset. It is intended for planning and approximate pins.
+
 ## Atlas v10
 
 Update each device from Settings → Check for updates, or use the update link. Wait for **Synced** before switching devices. The existing planner, PIN, recovery code and Google Sheets deployment still work. Test mode uses temporary examples. A new personal planner starts empty.
