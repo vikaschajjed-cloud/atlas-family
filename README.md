@@ -4,6 +4,21 @@
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
 
+## Atlas v10
+
+Update each device from Settings → Check for updates, or use the update link. Wait for **Synced** before switching devices. The existing planner, PIN, recovery code and Google Sheets deployment still work. Test mode uses temporary examples. A new personal planner starts empty.
+
+- **Dashboard and Today** — tap a flower to complete a habit. A linked flower opens its source. Finish every habit for today for a shower of petals. Star up to five habits, log water, sleep or steps from the dashboard, and hide or reorder the summary tiles in Customise dashboard.
+- **Linked tracking** — edit a goal or habit to use timer minutes, distinct meals logged, tasks completed, workout minutes, a custom tracker or net savings. A linked habit uses a daily threshold. Goals sum eligible days unless marked daily. Keep morning walks manual if your step total includes other walks.
+- **Dream Board** — add a vision, date, reason, cost and next step. Optionally link an existing goal, habit and savings jar. Add the next step to Today. If you choose a cover, Atlas stores a resized JPEG in your encrypted planner, with a combined cover limit of about 420 KB.
+- **Plans** — select Week, Month, Quarter or Year, add priorities and save a theme and reflection. Move open priorities forward or turn them into tasks. Once scheduled, complete or move those tasks in Tasks or Calendar.
+- **Calendar** — choose Plan my day or Plan my week. Review the proposed schedule before applying changes. Set wake time, peak focus hours, breaks and whether to keep timed family commitments fixed. Drag the bottom handle to resize a time block or tap it and enter a duration. Export .ics saves the visible dates as a file with local times. Keep that file private. It does not establish two-way calendar sync.
+- **My forest** — earn medals, review active days and unlock replay and seasonal colours at the sapling stage. Copy challenge puts a short progress message on the clipboard for you to share. Other planners stay private.
+- **Manifestations** — select a year, add words or phrases and personalise your scrolling word, speed, type and colour. Show manifestations opens the full-screen wall. Pause stops motion. Reduced motion preferences are respected.
+- **Savings** — create separate jars, record deposits and withdrawals, and see the remaining weekly amount and transaction history. After seven days a positive balance can give a projected date using average net savings since the first entry. These are manual records. No money moves, and no expense or bank account is changed.
+
+The app keeps an encrypted offline copy while syncing. For extra safety, export a private backup periodically. If two devices make incompatible changes, review the conflict before replacing either copy. Never upload a planner backup, personal invitation or recovery code to GitHub.
+
 ## Atlas v9
 
 - **Calendar** opens a rolling seven-day view starting on the selected date. Use Day or Month to change scale. Drag a flexible event or tap it to set an exact date and time. Review and apply to confirm. For a series, only the selected occurrence moves. Fixed and finished events stay in place.

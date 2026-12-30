@@ -665,3 +665,86 @@ body:has(.sanctuary){overflow:hidden}
 .atlasGuide a{color:var(--green);text-decoration:underline;overflow-wrap:anywhere}
 .atlasGuide .row input:not([type=checkbox]){min-width:0;flex:1}
 .atlasGuide small{line-height:1.45}
+
+.app .vCard,.app .vBanner,.vForm,.vTileList{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:14px;min-width:0;overflow-wrap:anywhere}
+.app section.vBanner,.app section.vBrief{background:radial-gradient(ellipse at 96% 15%,#a08aff25,transparent 55%),linear-gradient(117deg,#edaa6816,transparent),var(--paper)}
+.app .vBanner h2{font:clamp(26px,4vw,42px)/1.15 Georgia,serif;letter-spacing:-.04em}
+.app .vBanner small,.app .vCard small{color:var(--muted)}
+.vForm{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));background:var(--hair,#7771);border:1px solid var(--line);border-radius:18px;padding:16px;align-items:end}
+.vForm label,.dayPlan label:not(.row){display:grid;gap:6px;font-size:14px;font-weight:600;min-width:0}
+.vForm :is(input,textarea,select),.dayPlan select{width:100%;min-width:0;max-width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:var(--paper);font:400 16px DM,system-ui}
+.vForm input[type=file]{font-size:13px}
+.vForm input[type=date]{display:block;-webkit-appearance:none}
+.vForm input::file-selector-button{border:0;border-radius:10px;padding:6px;background:var(--light);color:var(--green)}
+.vForm textarea{resize:vertical}
+.vMeter,.vBalance{display:flex;align-items:center;gap:12px}
+.vMeter b{font-size:13px}
+.vMeter progress{appearance:none;border:0;background:var(--line);height:9px;width:100%;border-radius:14px;overflow:hidden;min-width:0;accent-color:#64d2b1}
+.vMeter progress::-webkit-progress-bar{background:none}
+.vMeter progress::-webkit-progress-value{background:linear-gradient(90deg,#45afaf,#80d5bb,#ffcc80);border-radius:14px;transition:width .5s}
+.vBalance>div{flex:1;min-width:0}
+.vBalance h2{font-size:clamp(22px,3vw,34px);margin-block:6px}
+.vJar{width:40%;max-width:200px;filter:drop-shadow(0 10px 8px #14112728)}
+.vCoin{animation:vDrop .65s cubic-bezier(.4,0,.2,1.4) backwards}
+@keyframes vDrop{from{transform:translateY(-180px) rotate(60deg)}}
+.vCover{width:100%;aspect-ratio:2.1;object-fit:cover;border-radius:16px;display:block}
+.vLand{background:radial-gradient(circle at 68% 50%,#fff4bf 0 10%,#ffb78a66 10.4%,transparent 22%),linear-gradient(175deg,#474876,#ce889a 49%,#ffcea0 65%,#775479);position:relative;overflow:hidden}
+.vLand:after,.vLand:before{content:'';position:absolute;inset:0;background:linear-gradient(155deg,#ffb785,#604e82 55%,#4e3c6b);clip-path:polygon(0 47%,22% 64%,39% 43%,66% 72%,87% 49%,100% 55%,100% 100%,0 100%)}
+.vLand:after{background:linear-gradient(30deg,#192349,#5d4762);clip-path:polygon(0 56%,28% 77%,57% 84%,100% 61%,100% 100%,0 100%)}
+.vCard summary,.vMedals summary,.vTiles summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--green)}
+.vCard .vAim{display:grid;gap:8px;justify-items:start;padding-block:8px;border-bottom:1px solid var(--line)}
+.vAim .vMeter{width:100%}
+.vCard button,.vBanner button,.vTiles button{white-space:normal;overflow-wrap:anywhere;min-width:0;text-align:left}
+.vTileList{grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));margin-block:12px}
+.vTileList>div{padding:7px;border:1px solid var(--line);border-radius:13px}
+.vTileList .soft{padding:7px 10px}
+.vTiles button[aria-pressed=false]{opacity:.7}
+.vFocus{display:flex;gap:9px;flex-wrap:wrap}
+.vBrief .vFocus button{background:var(--hair,#8881);border:1px solid var(--line);color:var(--ink)}
+.vBlooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,206px),1fr));gap:10px}
+.vHabit{display:grid;grid-template-columns:51px minmax(0,1fr) 28px;gap:6px;align-items:center;border:1px solid var(--line);border-radius:17px;padding:9px;background:var(--hair,#8881)}
+.vHabit .vName{display:grid;gap:4px;justify-content:start;font-size:14px;font-weight:600}
+.vName small{font-size:12px;font-weight:400}
+.vHabit .vFlower{width:51px;height:51px;display:block;padding:0;border-radius:50%;background:var(--line)}
+.vFlower svg{width:100%;height:100%;overflow:visible}
+.vFlower ellipse{fill:var(--flower);transform:scale(.54);opacity:.48;transition:transform .55s cubic-bezier(.2,1.6,.4,1),opacity .45s}
+.vFlower[aria-pressed=true] ellipse{transform:scale(1);opacity:1}
+.vFlower[aria-pressed=true] svg{filter:drop-shadow(0 1px 6px #e692aa55);transform:rotate(360deg);transition:transform .87s}
+.vPetals{position:fixed;z-index:100;inset:0;pointer-events:none;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse,#ffb88427,transparent 70%);animation:vShow 3.7s both}
+.vPetals>div{text-align:center;padding:24px 36px;background:#241c3bec;color:white;border:1px solid #ffddb066;border-radius:24px;box-shadow:0 15px 75px #0f0a2355}
+.vPetals strong{display:block;font:italic clamp(32px,6vw,70px) Georgia;color:#ffd1aa}
+.vPetals i{position:absolute;top:-36px;width:16px;height:26px;border-radius:80% 10%;animation:vFall 3s both}
+@keyframes vFall{from{transform:translate(-40px,-8vh)}to{transform:translate(42px,120vh) rotateZ(490deg) rotateY(510deg)}}
+@keyframes vShow{0%,100%{opacity:0}15%,78%{opacity:1}}
+.vMedals{margin-top:12px;display:grid;gap:10px}
+.vMedals .row{justify-content:center;gap:6px}
+.vMedals button{padding:7px 12px}
+.vMedals summary{color:#ffdcaf;margin-bottom:8px}
+.vMedals p{margin:8px 0}
+.vMedals span{background:#14152c66;border-radius:15px;padding:4px 9px}
+button:disabled{cursor:default}
+.vDialog{border:0;margin:0;padding:0;max-width:none;max-height:none;width:100%;height:100dvh;background:#111323;color:white}
+.vDialog::backdrop{background:#111323}
+body:has(.vDialog[open]){overflow:hidden}
+.vWall{isolation:isolate;position:relative;color:white;display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:minmax(0,1fr);min-height:clamp(380px,62dvh,780px);align-items:center;border-radius:24px;overflow:hidden;background:radial-gradient(ellipse at 20% 10%,#533565,transparent 64%),radial-gradient(ellipse at 100% 100%,#354480,transparent 52%),#17142a}
+.vWall:before{content:'';position:absolute;inset:0;background:radial-gradient(1px 1px at 20px 30px,#fffd,transparent),radial-gradient(2px 2px at 70px 80px,#ffeab37a,transparent);background-size:87px 105px,153px 161px;z-index:-1}
+.vDialog .vWall{height:100%;border-radius:0;min-height:0}
+.vWall .between{padding:16px clamp(13px,3vw,32px);font:14px DM,system-ui;gap:8px}
+.vWall .between small{font-size:11px;letter-spacing:.14em;color:#fff9ec}
+.vWall button{color:white;background:#ffffff15;font-size:13px;border-radius:50px;padding:8px 12px}
+.vCloud{min-height:0;max-height:58vh;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;align-content:safe center;gap:clamp(19px,3vw,46px);padding:40px 8%;overflow:auto}
+.vDialog .vCloud{max-height:100%;align-self:stretch}
+.vCloud span{max-width:95%;overflow-wrap:anywhere;font-size:clamp(25px,4.1vw,74px);line-height:1.09;letter-spacing:-.04em;text-align:center;text-shadow:0 2px 36px #ffe5c044;animation:vPulse 5s ease-in-out infinite alternate}
+.vCloud span:nth-child(3n+1){font-style:italic;color:var(--vTint)}
+.vCloud span:nth-child(4n+2){font-size:clamp(22px,3vw,52px);color:#ebdcff}
+@keyframes vPulse{0%,12%{transform:scale(.76) translateY(4px);opacity:.68}80%,100%{transform:scale(1.09) translateY(-5px);opacity:1}}
+.vTape{overflow:hidden;color:#21152b;background:var(--vTint);font-size:clamp(22px,3vw,54px);padding:5px 0;white-space:nowrap}
+.vTape>div{display:flex;width:max-content;animation:vRoll linear infinite}
+.vTape b{min-width:100vw}
+@keyframes vRoll{to{transform:translateX(-50%)}}
+.vPaused *{animation-play-state:paused!important}
+.calPane .vResize{position:absolute;bottom:0;left:0;width:100%;height:10px;cursor:ns-resize;touch-action:none}
+.vResize:after{content:'';display:block;height:3px;width:26%;margin:5px auto 0;background:#13203d55;border-radius:9px}
+@media(max-width:650px){.vWall .between{flex-wrap:wrap}.vWall .between small{font-size:10px}.vCard .vHabit{padding:6px}.vForm{padding:12px}.vCard .vBalance{gap:8px}.vWall .row{gap:5px}.vWall button{padding:7px 10px}.app header .row{min-width:0}.app header .viewIcon{flex-shrink:0}}
+@media(max-width:470px){.app header>.row:first-child{font-size:16px;overflow-wrap:anywhere}.app header .viewIcon{display:none}}
+@media(prefers-reduced-motion:reduce){.vWall *,.vCoin,.vPetals,.vPetals i,.vFlower *{animation:none!important;transition:none!important}.vPetals i{display:none}}

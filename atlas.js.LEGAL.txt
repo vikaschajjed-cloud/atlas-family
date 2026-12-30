@@ -75,6 +75,7 @@ lucide-react/dist/esm/icons/briefcase-business.mjs:
 lucide-react/dist/esm/icons/calendar-clock.mjs:
 lucide-react/dist/esm/icons/calendar-days.mjs:
 lucide-react/dist/esm/icons/calendar-plus.mjs:
+lucide-react/dist/esm/icons/calendar-range.mjs:
 lucide-react/dist/esm/icons/camera.mjs:
 lucide-react/dist/esm/icons/chart-no-axes-column.mjs:
 lucide-react/dist/esm/icons/chart-spline.mjs:
@@ -101,6 +102,7 @@ lucide-react/dist/esm/icons/heart-pulse.mjs:
 lucide-react/dist/esm/icons/heart.mjs:
 lucide-react/dist/esm/icons/house.mjs:
 lucide-react/dist/esm/icons/image-plus.mjs:
+lucide-react/dist/esm/icons/images.mjs:
 lucide-react/dist/esm/icons/languages.mjs:
 lucide-react/dist/esm/icons/layout-grid.mjs:
 lucide-react/dist/esm/icons/leaf.mjs:
@@ -119,6 +121,8 @@ lucide-react/dist/esm/icons/orbit.mjs:
 lucide-react/dist/esm/icons/panels-top-left.mjs:
 lucide-react/dist/esm/icons/pause.mjs:
 lucide-react/dist/esm/icons/pen-line.mjs:
+lucide-react/dist/esm/icons/pencil.mjs:
+lucide-react/dist/esm/icons/piggy-bank.mjs:
 lucide-react/dist/esm/icons/pill.mjs:
 lucide-react/dist/esm/icons/play.mjs:
 lucide-react/dist/esm/icons/plus.mjs:
