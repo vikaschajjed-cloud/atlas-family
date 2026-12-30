@@ -4,6 +4,16 @@
 
 Atlas brings your calendar, tasks, habits, goals, wellness logs, food diary, notes and history together in an installable web app. Each invited person has a separate planner. You can open the site in Chrome or Safari without a ChatGPT or GitHub account.
 
+## Atlas v12
+
+Open a category under Browse or use More → Find a page. Select the pin to show a page in the sidebar and the bookmark to show it on the bottom bar. A page can appear in both. The bottom bar has four slots. When it is full, choose a shortcut to replace. Use the menu at the top left on phones to open the sidebar. Both lists are saved with your planner.
+
+Open Habits for the combined year. The fill in each date shows how many scheduled habits were completed. Tap a month, then a date to review its habits. Select Full year below any habit for an individual calendar.
+
+The family join alert disappears automatically and can be swiped or dismissed. Administrators can still review members under Settings → Manage family.
+
+The dashboard opens with your habits. In Habits, Add habit starts an ongoing habit and Start challenge offers an editable seven-day duration.
+
 ## Atlas v11
 
 Use Settings → Check for updates on each device. Your existing planner, invitations and Google Sheets deployment stay in place. Wait for Synced before switching devices. Try test mode for a temporary planner with examples.
@@ -64,7 +74,7 @@ Breathe in Wellness offers optional offline sound. Keep the app open for the ses
 
 ## Atlas v5
 
-- **Today** opens with a moving mountain scene and quick entry. Tap the rings for your daily insights. The phone dock includes a central + for tasks, meals and other entries.
+- **Today** opens with a moving mountain scene and quick entry. Tap the rings for your daily insights. Use the + in the top bar for tasks, meals and other entries.
 - **Year** shows one tile per date. Drag the helix to rotate it, switch to Orbit or Wall, or use the slider, date picker or month labels. The wall runs January through December, Monday first. Switch Months to Activity to find days with entries. Open day takes you to the date you selected.
 - **Goal map** starts with an existing goal. Add up to eight focus areas, each with eight actions. Tap a focus to open it. Press an action to complete it for the selected day. Tap again to reopen it. On a small screen, tap a group in the overview to zoom in. The calendar button beside an action creates a linked task. Task completion, action completion and the numeric goal total are separate. Use Log progress for the total.
 - **Focus timer** opens from the clock icon. Choose a duration, switch between sunset and night, or minimise the session while you work. A finished timer appears in History. Use Phone alerts for reminders outside the app.
